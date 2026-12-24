@@ -339,7 +339,7 @@
       <div class="eyebrow"><span>Electrical Engineering</span><i>/</i><span>UBC Okanagan</span><i>/</i><span>Class of 2029</span><i>/</i><span>Kelowna, BC</span></div>
       <h1>Hugo De&nbsp;Jongh</h1>
       <p class="lede">I build and bench-test the electronics that make robots move.</p>
-      <p class="sub">Battery packs, motor drives, test rigs and the boards in between. I lead the electrical team on a competition robot at HEAT Robotics, design a low-current measurement board in a research lab, and work as an electrical co-op at Smith + Andersen.</p>
+      <p class="sub">Battery packs, motor drives, test rigs and the boards in between. I lead the electrical team on a competition robot at HEAT Robotics, design circuit boards in a research lab, and work as an electrical co-op at Smith + Andersen.</p>
       <div class="cta">
         <a class="btn primary" href="#work">See the work
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
@@ -549,41 +549,17 @@
     </article>
 
     <!-- 04 -->
-    <article class="project reveal" id="p4">
+    <article class="project reveal" id="p4" style="grid-template-columns:minmax(0,1fr)">
       <div class="text">
         <div class="num">04 / PCB DESIGN</div>
-        <h3>Femtoamp measurement board</h3>
+        <h3>Circuit boards for a research lab</h3>
         <div class="meta">Chaaban Lab, UBC Okanagan · Research Assistant · July 2026 to now</div>
-        <p class="intro">A femtoamp is a millionth of a billionth of an amp. At that level the circuit board itself can leak more current than the signal you are trying to measure, so the layout matters as much as the schematic.</p>
+        <p class="intro">I design and simulate circuit boards for a research lab, using LTspice and Altium. The details belong to the lab, so I don't share them here.</p>
         <ul>
-          <li>Designed a 4-layer test PCB in Altium around the ADA4530-1, with a guard ring and guard plane protecting the input, followed by filter and gain stages.</li>
-          <li>Simulated the amplifier and filter stages in LTspice before layout.</li>
+          <li>I simulate the circuit before I draw the board.</li>
           <li>Went through the datasheets pin by pin before ordering and caught a pinout error that would have made the board unusable.</li>
         </ul>
       </div>
-      <figure class="fig" style="margin:0">
-        <svg class="dia" viewBox="0 0 520 240" role="img" aria-label="Signal chain: a femtoamp input goes into the ADA4530-1 front end, which is surrounded by a guard ring and guard plane, then a filter stage, then a gain stage, then the output.">
-          <rect class="dash" x="84" y="58" width="180" height="124" rx="12"/>
-          <text class="s" x="174" y="46" text-anchor="middle" style="fill:var(--accent)">guard ring + guard plane</text>
-          <text class="s hot" x="8" y="108">fA input</text>
-          <path class="w hot" d="M8 120H118" marker-end="url(#ahh)"/>
-          <rect class="bx key" x="120" y="90" width="128" height="60" rx="8"/>
-          <text class="t" x="184" y="117.5" text-anchor="middle">ADA4530-1</text>
-          <text class="s" x="184" y="135.5" text-anchor="middle">front end</text>
-          <path class="w" d="M248 120H286" marker-end="url(#ah)"/>
-          <rect class="bx" x="288" y="90" width="84" height="60" rx="8"/>
-          <text class="t" x="330" y="117.5" text-anchor="middle">Filter</text>
-          <text class="s" x="330" y="135.5" text-anchor="middle">stage</text>
-          <path class="w" d="M372 120H394" marker-end="url(#ah)"/>
-          <rect class="bx" x="396" y="90" width="84" height="60" rx="8"/>
-          <text class="t" x="438" y="117.5" text-anchor="middle">Gain</text>
-          <text class="s" x="438" y="135.5" text-anchor="middle">stage</text>
-          <path class="w" d="M480 120H512" marker-end="url(#ah)"/>
-          <text class="s" x="512" y="108" text-anchor="end">out</text>
-          <text class="s" x="8" y="222">4-LAYER BOARD · ALTIUM · LTSPICE FIRST</text>
-        </svg>
-        <figcaption>Signal chain. The guard keeps board leakage away from the input.</figcaption>
-      </figure>
     </article>
 
     <!-- 05 -->
@@ -674,7 +650,7 @@
         <div>
           <h3>Chaaban Lab, UBC Okanagan</h3>
           <div class="role">Research Assistant, part-time</div>
-          <p class="d">PCB design and simulation for femtoamp current measurement.</p>
+          <p class="d">Circuit simulation and PCB design for a research project.</p>
         </div>
       </div>
       <div class="row reveal">
