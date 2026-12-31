@@ -294,6 +294,27 @@
   }
   @media screen and (max-width: 920px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .hero .face { max-width: 340px; } .benchrow { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
   @media screen and (max-width: 600px) { .hero .face { max-width: none; } .hero .face img { aspect-ratio: 1 / .92; } .index a { grid-template-columns: minmax(0, 1fr) auto; } .index span { grid-column: 1 / -1; grid-row: 2; font-size: 16px; } .index b { font-size: 19px; } .project h3, .project.big h3 { font-size: 27px; } .project { padding-bottom: 68px; } .benchpair { gap: 10px; } }
+  /* ---- v18: small polish (Dec 31). Looks only: no words, pictures or numbers changed. ---- */
+  @media screen {
+  /* the section links stay with you down a long page */
+  .nav { position: sticky; top: 0; z-index: 20; background: var(--bg); background: color-mix(in srgb, var(--bg) 86%, transparent); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+  .nav .wrap { padding-top: 8px; padding-bottom: 8px; }
+  html { scroll-padding-top: 76px; } article[id], section[id], header[id] { scroll-margin-top: 76px; }
+  /* the project list: each row answers the pointer, so it reads as a list of links */
+  .index a { margin: 0 -14px; padding-left: 14px; padding-right: 14px; transition: background-color .12s; }
+  .index a:hover, .index a:focus-visible { background: var(--card); background: color-mix(in srgb, var(--ink) 7%, transparent); }
+  .index a:hover b { text-decoration-color: var(--wire); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  /* pictures get a hairline edge, so a white drawing does not bleed into a white page or glare on a dark one */
+  main figure img, .board-pic img, .draws img, .shots img { outline: 1px solid var(--line); outline-offset: -1px; }
+  /* buttons and links change state smoothly instead of snapping */
+  .btn, .theme, .view button, .replay button, .spin button, .foot button, .next, .nav a { transition: background-color .12s, color .12s, border-color .12s; }
+  .btn.primary:hover { text-decoration: none; background: var(--wire); color: #14212c; }
+  .next:hover { text-decoration: none; border-bottom-color: var(--ink); }
+  main p a, main li a, .contact p a { text-decoration-color: var(--wire); text-decoration-thickness: 2px; }
+  ::selection { background: var(--tag); color: #14212c; }
+  }
+  @media screen and (max-width: 600px) { .index a { margin: 0 -8px; padding-left: 8px; padding-right: 8px; } html { scroll-padding-top: 68px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .theme, .index a, .next, .nav a, button { transition: none !important; } }
 </style>
 </head>
 <body>
